@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Transportation – Park City Luxury Transport</title>
+  <meta name="description" content="Elite Transportation delivers luxury Salt Lake City to Park City shuttle services with premium SUVs, licensed chauffeurs, and 24/7 availability." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --accent: #E95440;
+    }
+    body {
+      font-family: 'Source Sans 3', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Montserrat', 'Source Sans 3', system-ui, sans-serif;
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+  <header class="sticky top-0 z-50 bg-black/95 backdrop-blur border-b border-white/5">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <a href="#home" class="flex items-center gap-3 text-white transition hover:opacity-90">
+        <span class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-lg font-bold">ET</span>
+        <div class="leading-tight">
+          <span class="block text-sm uppercase tracking-[0.28em] text-white/70">Elite</span>
+          <span class="block text-lg font-semibold text-white">Transportation</span>
+        </div>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-medium text-white lg:flex">
+        <a href="#home" class="transition hover:text-[var(--accent)]">Home</a>
+        <a href="#about" class="transition hover:text-[var(--accent)]">About Us</a>
+        <a href="#services" class="transition hover:text-[var(--accent)]">Services</a>
+        <a href="#rates" class="transition hover:text-[var(--accent)]">Rates</a>
+        <a href="#faq" class="transition hover:text-[var(--accent)]">FAQ</a>
+        <a href="#blog" class="transition hover:text-[var(--accent)]">Blog</a>
+        <a href="#contact" class="transition hover:text-[var(--accent)]">Contact</a>
+      </nav>
+      <div class="hidden items-center gap-3 lg:flex">
+        <a href="tel:+14352380123" class="rounded-full border border-[var(--accent)] px-5 py-2 text-sm font-semibold text-white transition hover:bg-[var(--accent)] hover:text-white">Call Now</a>
+        <a href="#book" class="rounded-full bg-[var(--accent)] px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-[var(--accent)]/30 transition hover:-translate-y-0.5 hover:shadow-xl">Book Now</a>
+      </div>
+      <button class="inline-flex items-center justify-center rounded-full border border-white/20 p-2 text-white transition hover:border-[var(--accent)] lg:hidden" aria-label="Open Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="relative isolate overflow-hidden" aria-labelledby="hero-heading">
+      <div class="absolute inset-0 -z-10 bg-black/60"></div>
+      <div class="absolute inset-0 -z-20 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=2000&q=80');"></div>
+      <div class="mx-auto flex max-w-7xl flex-col gap-12 px-6 py-20 md:flex-row md:items-center lg:py-28">
+        <div class="max-w-2xl text-white" id="about">
+          <p class="mb-4 inline-flex items-center gap-2 bg-white/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.28em] text-white/80">SLC to Park City Shuttle</p>
+          <h1 id="hero-heading" class="mb-6 text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">Luxury Transportation from Salt Lake City to Park City</h1>
+          <p class="mb-6 text-lg text-white/80">Arrive in style with Elite Transportation – your family-owned Park City luxury car service. We deliver seamless Salt Lake City airport transfers with private chauffeurs who know every alpine curve.</p>
+          <p class="mb-8 text-base font-semibold uppercase tracking-[0.28em] text-white/70">24/7 Premium Transfers • Licensed &amp; Insured • Professional Drivers</p>
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <a href="#book" class="inline-flex items-center justify-center rounded-full bg-[var(--accent)] px-8 py-3 text-base font-semibold text-white shadow-xl shadow-[var(--accent)]/40 transition hover:-translate-y-0.5 hover:shadow-2xl">Book Your Ride</a>
+            <div class="text-left text-sm text-white/80">
+              <span class="block text-xs uppercase tracking-[0.24em] text-white/60">Call or Text 24/7</span>
+              <a href="tel:+14352380123" class="text-lg font-semibold text-white transition hover:text-[var(--accent)]">(435) 238-0123</a>
+            </div>
+          </div>
+        </div>
+        <div class="w-full max-w-md rounded-2xl bg-white/95 p-6 shadow-2xl" id="book">
+          <h2 class="mb-4 text-lg font-semibold text-gray-900">Request a Custom Quote</h2>
+          <form class="space-y-4">
+            <div>
+              <label for="pickup" class="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600">Pickup Location</label>
+              <input id="pickup" name="pickup" type="text" placeholder="Salt Lake City International Airport" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 shadow-sm outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent)]/30" required>
+            </div>
+            <div>
+              <label for="dropoff" class="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600">Drop-off Location</label>
+              <input id="dropoff" name="dropoff" type="text" placeholder="Park City Mountain Resort" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 shadow-sm outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent)]/30" required>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="date" class="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600">Date</label>
+                <input id="date" name="date" type="date" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 shadow-sm outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent)]/30" required>
+              </div>
+              <div>
+                <label for="time" class="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600">Time</label>
+                <input id="time" name="time" type="time" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 shadow-sm outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent)]/30" required>
+              </div>
+            </div>
+            <div>
+              <label for="passengers" class="mb-2 block text-xs font-semibold uppercase tracking-wider text-gray-600">Passengers</label>
+              <input id="passengers" name="passengers" type="number" min="1" max="14" placeholder="4" class="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 shadow-sm outline-none transition focus:border-[var(--accent)] focus:ring-2 focus:ring-[var(--accent)]/30" required>
+            </div>
+            <button type="submit" class="w-full rounded-xl bg-black px-5 py-3 text-sm font-semibold uppercase tracking-wide text-white transition hover:bg-[var(--accent)] hover:text-white">Get Quote</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white" id="services">
+      <div class="mx-auto max-w-7xl px-6 py-20">
+        <div class="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div class="max-w-2xl">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Services</p>
+            <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Tailored Luxury for Every Mountain Journey</h2>
+            <p class="mt-4 text-lg text-gray-600">Our premium fleet and discreet chauffeurs deliver seamless Salt Lake City airport transfers, graceful ski shuttles, and elevated corporate travel.</p>
+          </div>
+          <a href="#rates" class="inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)] transition hover:text-black">
+            Explore Rates
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+            </svg>
+          </a>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <article class="group flex flex-col rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div class="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-black text-white shadow-lg shadow-black/20">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-7 w-7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 9h15M4.5 9l.621-1.864A2.25 2.25 0 017.29 6h9.42a2.25 2.25 0 012.168 1.136L19.5 9m-15 0v8.25A2.25 2.25 0 006.75 19.5h10.5A2.25 2.25 0 0019.5 17.25V9" />
+              </svg>
+            </div>
+            <h3 class="mb-3 text-xl font-semibold text-gray-900">Airport Transfers</h3>
+            <p class="mb-6 text-sm text-gray-600">Executive SUVs meet you curbside for Salt Lake City airport transfers direct to your Park City residence or resort.</p>
+            <span class="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">SLC → Park City</span>
+          </article>
+          <article class="group flex flex-col rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div class="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-black text-white shadow-lg shadow-black/20">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-7 w-7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m6-6H6" />
+              </svg>
+            </div>
+            <h3 class="mb-3 text-xl font-semibold text-gray-900">Hourly Charter</h3>
+            <p class="mb-6 text-sm text-gray-600">Reserve by the hour for private ski concierge, après-dinner service, and bespoke itineraries across the Wasatch.</p>
+            <span class="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">Flexible Luxury</span>
+          </article>
+          <article class="group flex flex-col rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div class="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-black text-white shadow-lg shadow-black/20">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-7 w-7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9l7.5 6 7.5-6" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 9v9.75A2.25 2.25 0 0118.75 21H5.25A2.25 2.25 0 013 18.75V9" />
+              </svg>
+            </div>
+            <h3 class="mb-3 text-xl font-semibold text-gray-900">Group Transportation</h3>
+            <p class="mb-6 text-sm text-gray-600">Coordinated logistics for meetings, corporate retreats, and family reunions with multi-vehicle options.</p>
+            <span class="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">Up to 14 Guests</span>
+          </article>
+          <article class="group flex flex-col rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div class="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-black text-white shadow-lg shadow-black/20">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-7 w-7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6c2.485 0 4.5-1.567 4.5-3.5S14.485-1 12-1 7.5.567 7.5 2.5 9.515 6 12 6zm0 0v15m0 0c-3.314 0-6-1.343-6-3v-4.5m6 7.5c3.314 0 6-1.343 6-3v-4.5" />
+              </svg>
+            </div>
+            <h3 class="mb-3 text-xl font-semibold text-gray-900">Ski Shuttle Service</h3>
+            <p class="mb-6 text-sm text-gray-600">Seasonal shuttle runs with gear assistance, warm cabins, and timely arrivals for first chair powder days.</p>
+            <span class="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--accent)]">Winter Ready</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#F9F9F9]" id="rates">
+      <div class="mx-auto max-w-7xl px-6 py-20">
+        <div class="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div class="max-w-2xl">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Rates</p>
+            <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Transparent Pricing for Elevated Journeys</h2>
+            <p class="mt-4 text-lg text-gray-600">Request tailored quotes for bespoke itineraries or select from our most-requested routes from SLC to Park City and beyond.</p>
+          </div>
+          <a href="#book" class="inline-flex items-center gap-2 rounded-full border border-black px-5 py-2 text-sm font-semibold text-black transition hover:border-[var(--accent)] hover:text-[var(--accent)]">
+            Request Custom Quote
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+            </svg>
+          </a>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="flex flex-col rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div class="mb-4 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Airport Transfer</div>
+            <h3 class="text-2xl font-bold text-gray-900">SLC to Park City</h3>
+            <p class="mt-2 text-sm text-gray-600">Private SUV from Salt Lake City International Airport direct to your lodge or residence.</p>
+            <p class="mt-6 text-sm text-gray-500">Starting at</p>
+            <p class="text-3xl font-extrabold text-black">$189</p>
+            <ul class="mt-6 space-y-2 text-sm text-gray-600">
+              <li>• Meet &amp; greet service</li>
+              <li>• 60-minute wait included</li>
+              <li>• Complimentary refreshments</li>
+            </ul>
+          </div>
+          <div class="flex flex-col rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div class="mb-4 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Hourly Charter</div>
+            <h3 class="text-2xl font-bold text-gray-900">Executive SUV</h3>
+            <p class="mt-2 text-sm text-gray-600">Perfect for events, ski days, corporate meetings, and bespoke itineraries across the Wasatch.</p>
+            <p class="mt-6 text-sm text-gray-500">From</p>
+            <p class="text-3xl font-extrabold text-black">$125<span class="text-base font-semibold text-gray-500">/hr</span></p>
+            <ul class="mt-6 space-y-2 text-sm text-gray-600">
+              <li>• 3-hour minimum</li>
+              <li>• Professional chauffeur</li>
+              <li>• Premium amenities on board</li>
+            </ul>
+          </div>
+          <div class="flex flex-col rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div class="mb-4 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Groups</div>
+            <h3 class="text-2xl font-bold text-gray-900">Multi-Vehicle Coordination</h3>
+            <p class="mt-2 text-sm text-gray-600">Tailored proposals for weddings, retreats, and group ski shuttles with concierge dispatch.</p>
+            <p class="mt-6 text-sm text-gray-500">Custom</p>
+            <p class="text-3xl font-extrabold text-black">Quote</p>
+            <ul class="mt-6 space-y-2 text-sm text-gray-600">
+              <li>• Dedicated logistics team</li>
+              <li>• Real-time ride tracking</li>
+              <li>• Unified billing options</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#F9F9F9]" id="why">
+      <div class="mx-auto max-w-7xl px-6 py-20">
+        <div class="mb-12 max-w-2xl">
+          <p class="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Why Choose Us</p>
+          <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Every Detail Earns Your Trust</h2>
+          <p class="mt-4 text-lg text-gray-600">From real-time flight tracking to concierge-level service, Elite Transportation ensures every mountain transfer feels effortless, secure, and refined.</p>
+        </div>
+        <div class="grid gap-8 md:grid-cols-3">
+          <div class="flex gap-4">
+            <div class="mt-1 flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 bg-white text-black shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-4.97 0-9 3.358-9 7.5S7.03 18 12 18s9-3.358 9-7.5S16.97 3 12 3z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-gray-900">Licensed &amp; Insured</h3>
+              <p class="mt-2 text-sm text-gray-600">Fully compliant with Utah DOT regulations and commercial insurance for absolute peace of mind.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="mt-1 flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 bg-white text-black shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 21h4.5M4.5 10.5l7.5-7.5 7.5 7.5M4.5 15.75l7.5-7.5 7.5 7.5" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-gray-900">Premium Fleet</h3>
+              <p class="mt-2 text-sm text-gray-600">Late-model black SUVs with heated leather seats, Wi-Fi, bottled water, and room for all your gear.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="mt-1 flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 bg-white text-black shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 20.25c4.97 0 9-3.358 9-7.5 0-2.485-1.514-4.675-3.89-6.041a12.251 12.251 0 00-10.22 0C4.514 8.075 3 10.265 3 12.75c0 4.142 4.03 7.5 9 7.5z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-gray-900">Local Expertise</h3>
+              <p class="mt-2 text-sm text-gray-600">Family-owned team of Park City locals who navigate weather, traffic, and resort logistics with ease.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="mt-1 flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 bg-white text-black shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v6m0 6v6m-6-6h6m6 0h-6" />
+                <circle cx="12" cy="12" r="9" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-gray-900">24/7 Availability</h3>
+              <p class="mt-2 text-sm text-gray-600">On-call dispatch and chauffeurs ready for first flights, midnight arrivals, and storm days alike.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="mt-1 flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 bg-white text-black shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m6-6H6" />
+                <circle cx="12" cy="12" r="9" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-gray-900">Easy Payment Options</h3>
+              <p class="mt-2 text-sm text-gray-600">Secure online reservations, contactless in-vehicle payment, and corporate billing available.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="mt-1 flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 bg-white text-black shadow-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 6.75l9 4.5 9-4.5M3 12l9 4.5 9-4.5" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 17.25l9 4.5 9-4.5" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-gray-900">Real-time Flight Tracking</h3>
+              <p class="mt-2 text-sm text-gray-600">We monitor your arrivals so your chauffeur is ready when you land—no waiting, no stress.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white" id="social-proof">
+      <div class="mx-auto max-w-7xl px-6 py-20">
+        <div class="mb-14 grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+          <div>
+            <p class="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Testimonials</p>
+            <h2 class="mb-6 text-3xl font-bold text-gray-900 sm:text-4xl">Guests Love Our Park City Luxury Car Service</h2>
+            <p class="mb-8 text-lg text-gray-600">“Elite Transportation made our family ski trip effortless. Our chauffeur tracked our delayed flight, had hot towels ready, and even helped load ski bags. The ride up to Deer Valley felt like a private jet on wheels.”</p>
+            <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+              <a href="#book" class="inline-flex items-center justify-center rounded-full bg-[var(--accent)] px-8 py-3 text-sm font-semibold uppercase tracking-wide text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-2xl">Reserve Your Chauffeur</a>
+              <p class="text-sm text-gray-500">Over 500+ happy customers • 2+ years elevating Park City transfers</p>
+            </div>
+          </div>
+          <div class="grid gap-6">
+            <div class="rounded-3xl border border-gray-200 bg-[#F9F9F9] p-6 shadow-sm">
+              <p class="text-sm text-gray-700">“Professional, on time, and immaculate vehicles. We rely on Elite for our executive guests because their chauffeurs feel like part of our hospitality team.”</p>
+              <p class="mt-3 text-xs font-semibold uppercase tracking-[0.24em] text-black">— Park City Luxe Retreats</p>
+            </div>
+            <div class="rounded-3xl border border-gray-200 bg-[#F9F9F9] p-6 shadow-sm">
+              <p class="text-sm text-gray-700">“They made our wedding weekend seamless. Every guest transfer was coordinated down to the minute.”</p>
+              <p class="mt-3 text-xs font-semibold uppercase tracking-[0.24em] text-black">— Madison R.</p>
+            </div>
+            <div class="rounded-3xl border border-dashed border-gray-300 bg-white p-6 text-center text-sm text-gray-500">
+              Google Reviews widget placeholder
+            </div>
+          </div>
+        </div>
+        <div class="grid gap-6 text-center sm:grid-cols-3">
+          <div class="rounded-3xl border border-gray-200 p-8 shadow-sm">
+            <span class="text-4xl font-extrabold text-black">500+</span>
+            <p class="mt-2 text-xs uppercase tracking-[0.24em] text-gray-500">Happy Customers</p>
+          </div>
+          <div class="rounded-3xl border border-gray-200 p-8 shadow-sm">
+            <span class="text-4xl font-extrabold text-black">2+</span>
+            <p class="mt-2 text-xs uppercase tracking-[0.24em] text-gray-500">Years of Excellence</p>
+          </div>
+          <div class="rounded-3xl border border-gray-200 p-8 shadow-sm">
+            <span class="text-4xl font-extrabold text-black">24/7</span>
+            <p class="mt-2 text-xs uppercase tracking-[0.24em] text-gray-500">Dedicated Dispatch</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#F9F9F9]" id="partners">
+      <div class="mx-auto max-w-7xl px-6 py-16">
+        <div class="mb-10 flex flex-col gap-4 text-center md:text-left">
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Trusted Partners</p>
+          <h2 class="text-3xl font-bold text-gray-900">Aligned with Park City’s Finest Hosts</h2>
+          <p class="text-lg text-gray-600">Selected partner for boutique stays and hospitality leaders who demand precision logistics.</p>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2">
+          <div class="flex items-center justify-center rounded-3xl border border-gray-200 bg-white p-10 shadow-sm">
+            <span class="text-xl font-semibold tracking-[0.2em] text-gray-700">Park City Hostel</span>
+          </div>
+          <div class="flex items-center justify-center rounded-3xl border border-gray-200 bg-white p-10 shadow-sm">
+            <span class="text-xl font-semibold tracking-[0.2em] text-gray-700">Park City Chamber of Commerce</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white" id="faq">
+      <div class="mx-auto max-w-7xl px-6 py-20">
+        <div class="mb-12 max-w-2xl">
+          <p class="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">FAQ</p>
+          <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Frequently Asked Questions</h2>
+          <p class="mt-4 text-lg text-gray-600">A few quick answers about our Park City luxury car service. Need more details? Our concierge team is a call away.</p>
+        </div>
+        <div class="space-y-4">
+          <details class="group rounded-2xl border border-gray-200 bg-[#F9F9F9] p-6 transition hover:border-black">
+            <summary class="flex cursor-pointer items-center justify-between text-lg font-semibold text-gray-900">
+              How far in advance should I book my SLC to Park City shuttle?
+              <span class="ml-3 inline-flex h-9 w-9 items-center justify-center rounded-full border border-gray-300 text-gray-600 transition group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-4 text-sm text-gray-600">Reserve as early as possible during peak ski season. We accept last-minute bookings and same-day airport transfers 24/7, subject to availability.</p>
+          </details>
+          <details class="group rounded-2xl border border-gray-200 bg-[#F9F9F9] p-6 transition hover:border-black">
+            <summary class="flex cursor-pointer items-center justify-between text-lg font-semibold text-gray-900">
+              Do you monitor flights for Salt Lake City airport transfers?
+              <span class="ml-3 inline-flex h-9 w-9 items-center justify-center rounded-full border border-gray-300 text-gray-600 transition group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-4 text-sm text-gray-600">Yes. Real-time flight tracking ensures your chauffeur is staged when you land, with complimentary wait time built into every booking.</p>
+          </details>
+          <details class="group rounded-2xl border border-gray-200 bg-[#F9F9F9] p-6 transition hover:border-black">
+            <summary class="flex cursor-pointer items-center justify-between text-lg font-semibold text-gray-900">
+              Can you accommodate child seats or extra ski gear?
+              <span class="ml-3 inline-flex h-9 w-9 items-center justify-center rounded-full border border-gray-300 text-gray-600 transition group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-4 text-sm text-gray-600">Absolutely. Let us know during booking and we will outfit your vehicle with premium child seats, ski boxes, or additional luggage carriers.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#F9F9F9]" id="blog">
+      <div class="mx-auto max-w-7xl px-6 py-20">
+        <div class="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div class="max-w-2xl">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Blog</p>
+            <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Insights from the Wasatch</h2>
+            <p class="mt-4 text-lg text-gray-600">Discover travel tips, seasonal guides, and insider intel from our chauffeurs serving Park City’s luxury travelers.</p>
+          </div>
+          <a href="#" class="inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)] transition hover:text-black">
+            View All Posts
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+            </svg>
+          </a>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="flex flex-col justify-between rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Travel Tips</span>
+              <h3 class="mt-4 text-xl font-semibold text-gray-900">How to Maximize Your Salt Lake City Airport Transfers</h3>
+              <p class="mt-3 text-sm text-gray-600">Streamline arrivals with our concierge pre-arrival checklist, from baggage handling to après ski reservations.</p>
+            </div>
+            <a href="#" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-black transition hover:text-[var(--accent)]">
+              Read More
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+              </svg>
+            </a>
+          </article>
+          <article class="flex flex-col justify-between rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Local Intel</span>
+              <h3 class="mt-4 text-xl font-semibold text-gray-900">Best Après Spots After Your Park City Luxury Car Service</h3>
+              <p class="mt-3 text-sm text-gray-600">Our chauffeurs share their favorite lounges, private dining, and spa escapes within minutes of the slopes.</p>
+            </div>
+            <a href="#" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-black transition hover:text-[var(--accent)]">
+              Read More
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+              </svg>
+            </a>
+          </article>
+          <article class="flex flex-col justify-between rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-[0.28em] text-gray-500">Seasonal Guide</span>
+              <h3 class="mt-4 text-xl font-semibold text-gray-900">Winter Road Conditions &amp; Chauffeur Insights</h3>
+              <p class="mt-3 text-sm text-gray-600">Stay ahead of the weather with real-time advice from drivers navigating Guardsman Pass and I-80 daily.</p>
+            </div>
+            <a href="#" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-black transition hover:text-[var(--accent)]">
+              Read More
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-black" id="final-cta">
+      <div class="mx-auto max-w-5xl px-6 py-20 text-center text-white">
+        <h2 class="mb-8 text-3xl font-extrabold text-[var(--accent)] sm:text-4xl">Ready to Experience Elite Transportation?</h2>
+        <a href="#book" class="inline-flex items-center justify-center rounded-full bg-[var(--accent)] px-10 py-3 text-base font-semibold uppercase tracking-wide text-white shadow-xl shadow-[var(--accent)]/30 transition hover:-translate-y-0.5 hover:bg-white hover:text-black">Book Now</a>
+        <p class="mt-6 text-sm text-white/70">Call (435) 238-0123 • Available 24/7</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black" id="contact">
+    <div class="mx-auto max-w-7xl px-6 py-16 text-white">
+      <div class="grid gap-12 lg:grid-cols-4">
+        <div>
+          <span class="text-sm uppercase tracking-[0.28em] text-white/60">Elite Transportation</span>
+          <p class="mt-4 text-lg font-semibold">Park City Luxury Transport</p>
+          <p class="mt-4 text-sm text-white/60">SLC to Park City Shuttle • Salt Lake City Airport Transfers • Park City Luxury Car Service.</p>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-[0.24em]">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/70">
+            <li>(435) 238-0123</li>
+            <li><a href="mailto:ride@elitetransportpc.com" class="transition hover:text-[var(--accent)]">ride@elitetransportpc.com</a></li>
+            <li>Park City, Utah</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-[0.24em]">Quick Links</h3>
+          <ul class="mt-4 space-y-2 text-sm text-white/70">
+            <li><a href="#services" class="transition hover:text-[var(--accent)]">Services</a></li>
+            <li><a href="#rates" class="transition hover:text-[var(--accent)]">Rates</a></li>
+            <li><a href="#faq" class="transition hover:text-[var(--accent)]">FAQ</a></li>
+            <li><a href="#blog" class="transition hover:text-[var(--accent)]">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-[0.24em]">Connect</h3>
+          <div class="mt-4 flex gap-3">
+            <a href="#" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition hover:border-[var(--accent)] hover:text-[var(--accent)]" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-5 w-5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 3.75h9a3.75 3.75 0 013.75 3.75v9a3.75 3.75 0 01-3.75 3.75h-9A3.75 3.75 0 013.75 16.5v-9A3.75 3.75 0 017.5 3.75z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 7.5h.008v.008H16.5V7.5z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15a3 3 0 100-6 3 3 0 000 6z" />
+              </svg>
+            </a>
+            <a href="#" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition hover:border-[var(--accent)] hover:text-[var(--accent)]" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-5 w-5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h-3a3 3 0 00-3 3v3H6v3h3v9h3v-9h3l1-3h-4V6a1 1 0 011-1h3V3z" />
+              </svg>
+            </a>
+            <a href="#" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white transition hover:border-[var(--accent)] hover:text-[var(--accent)]" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-5 w-5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 8.25c1.657 0 3 1.57 3 3.5v7.25H16.5V12c0-.828-.672-1.5-1.5-1.5S13.5 11.172 13.5 12v7.5H10.5V9h3v1.05c.465-.678 1.395-1.8 3-1.8zM7.5 9H4.5v10.5h3V9zM6 4.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 text-center text-xs text-white/50">
+        <div class="flex flex-col items-center justify-center gap-3 md:flex-row">
+          <span>© <span id="year">2024</span> Elite Transportation. All Rights Reserved.</span>
+          <div class="flex gap-4">
+            <a href="#" class="transition hover:text-[var(--accent)]">Privacy Policy</a>
+            <a href="#" class="transition hover:text-[var(--accent)]">Terms</a>
+            <a href="#" class="transition hover:text-[var(--accent)]">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
